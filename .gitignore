@@ -1,0 +1,71 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== uv / virtual environments =====
+.venv/
+__pypackages__/
+
+# ===== Django =====
+*.sqlite3
+db.sqlite3
+local_settings.py
+.env
+
+# Django media & static collected files
+media/
+staticfiles/
+
+# Django cache & sessions
+*.cache
+django_cache/
+
+# ===== Test / coverage =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Logs / cache =====
+*.log
+.cache/
+
+# ===== Temporary files =====
+temp/
+
+# ===== Deployment files =====
+*.zip
+
+
+# =====
+
+# ===== Packaging / Distribution =====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Celery (If used) =====
+celerybeat-schedule
+
+# ===== Typing & Linting =====
+.mypy_cache/
+.ruff_cache/
+
+# ===== Additional Secrets & Envs =====
+.env.*
+!.env.example
+*.bak
+
+# ===== Frontend / Node (Optional) =====
+node_modules/
